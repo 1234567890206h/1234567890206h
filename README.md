@@ -1,0 +1,23 @@
+# 0.140 → 0.514 in one week, and then my local CV said 0.887 🤯
+
+Hi, I'm **Mohammed Hasan Abdullah**, a Kaggle competitor who likes finding out *why* things work or break, and sharing it so others don't fall into the same traps.
+
+## 🔬 Latest: Enveda CASMI 2026, molecule ID from mass spectra
+- **19 submissions, 13 numbered plans**, every result logged, including the failures.
+- Built a **local validation kit** that runs any public notebook end-to-end on known molecules, and found that it **leaks** (0.887 locally vs 0.514 on the LB).
+- Everything is open (Apache 2.0):
+  - 🧰 Kit on GitHub: [casmi26-validation-kit](https://github.com/1234567890206h/casmi26-validation-kit)
+  - 📦 Kaggle dataset: [CASMI26 Local Validation Kit + Leakage Warning](https://www.kaggle.com/datasets/mohammedhasanabdulla/enveda-plan13-valkit)
+  - 📒 Experiment log: [CASMI26 log: what moved the LB and what did not](https://www.kaggle.com/code/mohammedhasanabdulla/casmi26-log-what-moved-the-lb-and-what-did-not)
+  - 💬 Discussion: [Your CV is lying to you](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/765703)
+
+## 🏁 What I bring to a team
+- Disciplined experiment tracking: every idea gets a numbered plan, a result and a reason.
+- I cut what doesn't work fast (a gain under +0.005 is noise, so the plan is dropped).
+- Ops know-how: keeping long GPU runs, commits and submission queues moving.
+
+## 🤝 Looking for teammates
+Open to joining teams in upcoming Kaggle competitions.
+Find me on Kaggle: [mohammedhasanabdulla](https://www.kaggle.com/mohammedhasanabdulla)
+
+⭐ If the kit saved you a submission, a star or an upvote is appreciated.
