@@ -1,6 +1,6 @@
 # 0.140 → 0.514 in one week, and then my local CV said 0.887 🤯
 
-Hi, I'm **Mohammed Hasan Abdullah**, a Kaggle competitor who likes finding out *why* things work or break, and sharing it so others don't fall into the same traps.
+Hi, I'm **Mohammed Hasan Abdullah**, a Document Controller from Basrah, Iraq, and a Kaggle competitor who likes finding out *why* things work or break, and sharing it so others don't fall into the same traps.
 
 ## 🔬 Latest: Enveda CASMI 2026, molecule ID from mass spectra
 - **19 submissions, 13 numbered plans**, every result logged, including the failures.
@@ -9,7 +9,11 @@ Hi, I'm **Mohammed Hasan Abdullah**, a Kaggle competitor who likes finding out *
   - 🧰 Kit on GitHub: [casmi26-validation-kit](https://github.com/1234567890206h/casmi26-validation-kit)
   - 📦 Kaggle dataset: [CASMI26 Local Validation Kit + Leakage Warning](https://www.kaggle.com/datasets/mohammedhasanabdulla/enveda-plan13-valkit)
   - 📒 Experiment log: [CASMI26 log: what moved the LB and what did not](https://www.kaggle.com/code/mohammedhasanabdulla/casmi26-log-what-moved-the-lb-and-what-did-not)
-  - 💬 Discussion: [Your CV is lying to you](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/765703)
+  - 💬 Discussions:
+    - [Your CV is lying to you: MRR 0.887 locally vs 0.514 on the LB](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/765703)
+    - [Lost 26 hours to "Committing…" and "Queued": 4 fixes](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/766361)
+    - [Your top-2 public scores may be the same bet twice](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/767602)
+- Final pick: best public (0.514) + a class-3 hedge (0.512). Final private rank: coming after 14 Dec 2026.
 
 ## 🏁 What I bring to a team
 - Disciplined experiment tracking: every idea gets a numbered plan, a result and a reason.
