@@ -15,6 +15,13 @@ Hi, I'm **Mohammed Hasan Abdullah**, a Document Controller from Basrah, Iraq, an
     - [Your top-2 public scores may be the same bet twice](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/767602)
 - Final pick: best public (0.514) + a class-3 hedge (0.512). Final private rank: coming after 14 Dec 2026.
 
+## Also: Name That LLM, 18-model text attribution
+- Public stack selected: 0.726 on the public LB. Best self-built model: 0.554 (ModernBERT-base, two-stage), with every failure logged.
+- Discussion: [Why did my 0.589 CV score 0.554 on the LB? 3 numbers that explain the NTL CV-vs-LB gap](https://www.kaggle.com/competitions/name-that-llm/discussion/767607)
+- Discussion: [Validation: full prompt groups vs 1-2 per prompt](https://www.kaggle.com/competitions/name-that-llm/discussion/765699)
+- Notebook: [NTL validation demo: full groups vs 1-2 per prompt](https://www.kaggle.com/code/mohammedhasanabdulla/ntl-validation-demo-full-groups-vs-1-2-per-prompt)
+- Final private rank: coming after 13 Jan 2027.
+
 ## 🏁 What I bring to a team
 - Disciplined experiment tracking: every idea gets a numbered plan, a result and a reason.
 - I cut what doesn't work fast (a gain under +0.005 is noise, so the plan is dropped).
