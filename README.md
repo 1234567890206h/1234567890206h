@@ -32,3 +32,13 @@ Open to joining teams in upcoming Kaggle competitions.
 Find me on Kaggle: [mohammedhasanabdulla](https://www.kaggle.com/mohammedhasanabdulla)
 
 ⭐ If the kit saved you a submission, a star or an upvote is appreciated.
+
+
+## 📣 Find me
+- 💼 LinkedIn: [Mohammed Hasan](https://www.linkedin.com/in/mohammed-h-525070129)
+- 🏆 Kaggle: [mohammedhasanabdulla](https://www.kaggle.com/mohammedhasanabdulla)
+- ✍️ Medium: [@mmhhh7m](https://medium.com/@mmhhh7m)
+- 🧑‍💻 dev.to: [1234567890206h](https://dev.to/1234567890206h)
+- 📝 Hashnode: [@mohammedhasanabdulla](https://hashnode.com/@mohammedhasanabdulla)
+
+**New (15 Dec 2026):** [The public LB was a 4x magnifying glass: 17 of our submissions, public vs private](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/768137): public 0.532 became 0.370 private.
