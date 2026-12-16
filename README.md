@@ -13,7 +13,8 @@ Hi, I'm **Mohammed Hasan Abdullah**, a Document Controller from Basrah, Iraq, an
     - [Your CV is lying to you: MRR 0.887 locally vs 0.514 on the LB](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/765703)
     - [Lost 26 hours to "Committing…" and "Queued": 4 fixes](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/766361)
     - [Your top-2 public scores may be the same bet twice](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/767602)
-- Final pick: best public (0.514) + a class-3 hedge (0.512). Final private rank: coming after 14 Dec 2026.
+- **Final (preliminary private LB): 2374th, private MRR 0.366**, up 424 places from public. Public range across our submissions was +0.052, private only +0.016.
+- 📝 Solution writeup: [Public LB was a 4x magnifying glass: 17 submissions, public vs private](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/public-lb-was-a-4x-magnifying-glass-17-submission)
 
 ## Also: Name That LLM, 18-model text attribution
 - Public stack selected: 0.726 on the public LB. Best self-built model: 0.554 (ModernBERT-base, two-stage), with every failure logged.
@@ -40,5 +41,7 @@ Find me on Kaggle: [mohammedhasanabdulla](https://www.kaggle.com/mohammedhasanab
 - ✍️ Medium: [@mmhhh7m](https://medium.com/@mmhhh7m)
 - 🧑‍💻 dev.to: [1234567890206h](https://dev.to/1234567890206h)
 - 📝 Hashnode: [@mohammedhasanabdulla](https://hashnode.com/@mohammedhasanabdulla)
+
+**New (16 Dec 2026):** [Enveda solution writeup: 17 submissions, public vs private](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/writeups/public-lb-was-a-4x-magnifying-glass-17-submission)
 
 **New (15 Dec 2026):** [The public LB was a 4x magnifying glass: 17 of our submissions, public vs private](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/768137): public 0.532 became 0.370 private.
